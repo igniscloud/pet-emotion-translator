@@ -1,0 +1,25 @@
+.DS_Store
+
+# Local environment and editor state
+.env
+.env.*
+.vscode/
+.idea/
+.codex/
+
+# Ignis local project binding
+.ignis/
+
+# Dependencies and build output
+node_modules/
+services/web/node_modules/
+services/web/dist/
+services/api/target/
+target/
+
+# Review/runtime artifacts
+.dev/review-assets/
+.dev/review-screenshots/
+.dev/*_result.json
+.dev/*_results.json
+.dev/review_*.mjs
